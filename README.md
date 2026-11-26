@@ -11,7 +11,7 @@
   <a href="https://newsolara.org/download/">Open the download page</a>
 </p>
 
-> **Independent resource notice:** This repository and **newsolara.org** are independent third-party resources. They are not official Solara properties and are not affiliated with, endorsed by, or operated by the Solara developers or Roblox Corporation. All product and company names belong to their respective owners.
+> **Independent resource notice:** This repository is independent third-party resource. They are not official Solara properties and are not affiliated with, endorsed by, or operated by the Solara developers or Roblox Corporation. All product and company names belong to their respective owners.
 
 ## About
 
